@@ -1,15 +1,21 @@
 # 百应外呼工作台发布与下载
 
-当前正式版本：**0.6.4**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+## 0.6.5 排期修复与日期范围
 
-- [下载0.6.4](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.4)
+相同内容的重复任务只同步一次；重排不会再生成已保留的历史身份。不同日期或配置仍需核对，已检查和执行记录保留。生成排期与手动同步支持今天起一周、双周、一个月及手工日期，园区可全部选择；配置与执行支持多条件排序。
+
+更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。Excel式表头筛选及总览仪表盘尚未实施。
+
+当前正式版本：**0.6.5**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+
+- [下载0.6.5](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.5)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.4/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.4/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.4/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/KNOWN-LIMITATIONS.md)
 
-## 0.6.4
+## 0.6.5
 
 执行工作台现为“配置与执行”“执行进度”两个页面。统一表格中按园区（多选）、名称、线路和检查状态筛选，勾选后批量配置线路、并发和客服，再逐条或批量检查、执行。配置自动保存并记忆，检查后修改线路/并发自动局部校验，状态读取失败或保存未完成时禁止使用旧结果启动；同线路本次累计并发超过1000仍须确认。
 
