@@ -1,21 +1,31 @@
 # 百应外呼工作台发布与下载
 
+## 0.6.6 检查与排期保存修复
+
+修复百应当天空任务列表页码0导致检查全部失败。排期日期控制本次编辑、生成和同步，切换不自动重排；月度按自然月第N个周几重复。园区栏自动换行，清洗页隐藏无效园区栏。
+
+数据导入增加“保存更改”和清楚的保存状态，保存、导航、退出前收集正在输入的修改。编辑目录与已生效、历史快照分离，删除/改名不会由旧快照恢复；仅清理证据明确的旧合成副本。保存草稿不会自动外呼，实际排期仍须手动预览确认同步；历史和外部结果未知任务继续保护。
+
+升级前备份并退出工作台，保留个人配置和数据。分页错误可升级后重新检查，不用为此重清洗或重排。线路ID不按同名自动替换；GitHub仍为更新源。
+
+[0.6.6 正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.6)
+
 ## 0.6.5 排期修复与日期范围
 
 相同内容的重复任务只同步一次；重排不会再生成已保留的历史身份。不同日期或配置仍需核对，已检查和执行记录保留。生成排期与手动同步支持今天起一周、双周、一个月及手工日期，园区可全部选择；配置与执行支持多条件排序。
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。Excel式表头筛选及总览仪表盘尚未实施。
 
-当前正式版本：**0.6.5**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.6.6**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.6.5](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.5)
+- [下载0.6.6](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.6)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.5/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/KNOWN-LIMITATIONS.md)
 
-## 0.6.5
+## 0.6.4
 
 执行工作台现为“配置与执行”“执行进度”两个页面。统一表格中按园区（多选）、名称、线路和检查状态筛选，勾选后批量配置线路、并发和客服，再逐条或批量检查、执行。配置自动保存并记忆，检查后修改线路/并发自动局部校验，状态读取失败或保存未完成时禁止使用旧结果启动；同线路本次累计并发超过1000仍须确认。
 
