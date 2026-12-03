@@ -1,5 +1,14 @@
 # 百应外呼工作台发布与下载
 
+## 0.6.7 业务模式与排期保存
+
+- 在「系统设置 → 园区与业务配置」选择实体版或商资版。商资任务支持「不含C」「C1轮以上」「C2轮以上」，新任务默认「C2轮以上」。
+- 园区 CSMS 模块映射可直接修改园区名称，列表和表单显示园区名称及模块 ID。
+- 排期草稿仅在有改动时保存。遇到冲突时，可先保存本机编辑副本，再载入最新草稿。
+- 「数据与维护 → 存储与清理」可预览旧更新文件，清理时保留最近一份可用的回退备份。
+
+[0.6.7 正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.7)
+
 ## 0.6.6 检查与排期保存修复
 
 修复百应当天空任务列表页码0导致检查全部失败。排期日期控制本次编辑、生成和同步，切换不自动重排；月度按自然月第N个周几重复。园区栏自动换行，清洗页隐藏无效园区栏。
@@ -16,14 +25,14 @@
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。Excel式表头筛选及总览仪表盘尚未实施。
 
-当前正式版本：**0.6.6**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.6.7**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.6.6](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.6)
+- [下载0.6.7](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.7)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.6/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
