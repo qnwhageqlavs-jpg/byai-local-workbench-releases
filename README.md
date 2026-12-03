@@ -1,5 +1,13 @@
 # 百应外呼工作台发布与下载
 
+## 0.7.0 商资版执行工作台与总排期仪表盘
+
+- 商资同事在「系统设置 → 园区与业务配置」启用商资版，配置商资园区的客服推广模块映射。任务可单条或批量选择「不含C」「C1轮以上」「C2轮以上」，新任务默认 C2 轮以上。
+- 总览支持本周、下周、未来四周和自选日期。按日或按周查看，点数字或合计即可在表格下方打开对应的任务。
+- 明细按未执行、已执行分别查看，支持每页 10、20、50 或 100 条。
+
+[0.7.0 正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.0)
+
 ## 0.6.7 业务模式与排期保存
 
 - 在「系统设置 → 园区与业务配置」选择实体版或商资版。商资任务支持「不含C」「C1轮以上」「C2轮以上」，新任务默认「C2轮以上」。
@@ -23,16 +31,16 @@
 
 相同内容的重复任务只同步一次；重排不会再生成已保留的历史身份。不同日期或配置仍需核对，已检查和执行记录保留。生成排期与手动同步支持今天起一周、双周、一个月及手工日期，园区可全部选择；配置与执行支持多条件排序。
 
-更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。Excel式表头筛选及总览仪表盘尚未实施。
+更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。0.6.5 当时尚未提供 Excel 式表头筛选及总览仪表盘。
 
-当前正式版本：**0.6.7**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.7.0**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.6.7](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.6.7)
+- [下载0.7.0](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.0)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.6.7/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
