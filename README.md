@@ -1,5 +1,17 @@
 # 百应外呼工作台发布与下载
 
+## 0.7.2 补排与周期模板
+
+生成排期页左侧为待排池，右侧为周期模板与日期明细。只需给部分任务加排时，进入「补排模式」，拖到具体日期补一次，或拖到模板星期格逐周补排。
+
+浅紫色条目为本轮待同步补排。模板中可直接拖动，选择「只改这周」或「本范围后续日期」，也可删除当天或当前范围内同任务同星期几的全部待同步条目。Ctrl+Z 每次撤销一步操作。
+
+补排以已同步的实际排期为基础，使用最新保存的任务和话术匹配。点「预览补排同步」核对前后内容，再确认应用。补排不保存草稿，退出时可选同步、取消或仍要退出。
+
+日期栏显示星期和日期，仅有任务的日期加粗，周与周之间留白。周一正常参与排期，周五允许没有任务。商资版会纠正尚未执行任务沿用的旧实体客服选项。
+
+[下载 0.7.2 正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.2)
+
 ## 0.7.1 园区同步和程序更新
 
 在「生成排期」里修改各园区的排期，再点「手动同步到执行工作台」。勾选需要更新的园区，核对日期和任务后确认。毛集只改一天、涟水改两周时，两地分别按各自的待更新日期同步。任务改期会同时处理原日和新日。
@@ -43,14 +55,14 @@
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。0.6.5 当时尚未提供 Excel 式表头筛选及总览仪表盘。
 
-当前正式版本：**0.7.1**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.7.2**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.7.1](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.1)
+- [下载0.7.2](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.2)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
