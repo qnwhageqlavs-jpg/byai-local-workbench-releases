@@ -1,5 +1,15 @@
 # 百应外呼工作台发布与下载
 
+## 0.7.1 园区同步和程序更新
+
+在「生成排期」里修改各园区的排期，再点「手动同步到执行工作台」。勾选需要更新的园区，核对日期和任务后确认。毛集只改一天、涟水改两周时，两地分别按各自的待更新日期同步。任务改期会同时处理原日和新日。
+
+商资版已放宽同一任务两次排期之间的跨日间隔限制。
+
+正常打开工作台时会自动检查新版。安装完成后首次打开会显示安装结果，下次正常启动恢复检查。如果旧版一直提示「未能确认更新器结果」，请保存工作、从托盘退出，再运行正式安装包覆盖原目录。
+
+[下载 0.7.1 正式安装包并查看更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.1)
+
 ## 0.7.0 商资版执行工作台与总排期仪表盘
 
 - 商资同事在「系统设置 → 园区与业务配置」启用商资版，配置商资园区的客服推广模块映射。任务可单条或批量选择「不含C」「C1轮以上」「C2轮以上」，新任务默认 C2 轮以上。
@@ -33,14 +43,14 @@
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。0.6.5 当时尚未提供 Excel 式表头筛选及总览仪表盘。
 
-当前正式版本：**0.7.0**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.7.1**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.7.0](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.0)
+- [下载0.7.1](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.1)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.0/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.1/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
