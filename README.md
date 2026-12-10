@@ -1,5 +1,15 @@
 # 百应外呼工作台发布与下载
 
+## 0.7.3 数据处理与执行恢复
+
+可先进入「数据处理」扫描原始目录，选择文件后清洗，再进入排期工作台匹配。只扫描符合「MMDD园区-包名」规则的 CSV、XLSX 或 XLS 文件；原文件保持，处理结果保留独立版本。未变化的结果可以复用，完成清洗不会自动创建园区、任务或更改匹配。
+
+商资版周五按普通工作日排期，取消周五专属规避和上限；实体版及节假日保护保持。总排期仪表盘园区可多选、全选和清空，沿用原控件样式；匹配状态用颜色区分。
+
+新建每日任务采用百应后台默认外呼时段。执行失败后，按详情中的故障节点重试，保留原远端任务和成功批次；客服登记、客户导入可按已确认策略重发，启动结果未知仍需先核验。
+
+[下载 0.7.3 正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.3)
+
 ## 0.7.2 补排与周期模板
 
 生成排期页左侧为待排池，右侧为周期模板与日期明细。只需给部分任务加排时，进入「补排模式」，拖到具体日期补一次，或拖到模板星期格逐周补排。
@@ -55,14 +65,14 @@
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。0.6.5 当时尚未提供 Excel 式表头筛选及总览仪表盘。
 
-当前正式版本：**0.7.2**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.7.3**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.7.2](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.2)
+- [下载0.7.3](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.3)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.2/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.3/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.3/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.3/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
