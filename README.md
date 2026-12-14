@@ -1,5 +1,17 @@
 # 百应外呼工作台发布与下载
 
+## 0.7.5 企业否词与数据处理
+
+数据处理按「待处理 / 清洗结果 / 否词记录」查看。单包导入与批量文件共用预览及确认处理，页签和目录操作同排。名称和内容均确认不是数据包的文件隐藏；内容不确定的来源保留核对入口。
+
+内置「基础版」1515词，仅按企业名称包含关系筛选；可选其他否词表或不使用，首次默认不使用，已有选择保留。逐包预览企业数、电话数、预计剔除企业数及占比；剔除达到1000家须明确确认。词表可随程序更新，也可本地导入Excel/CSV或点击在线更新单独升级。已有结果和任务绑定不会自动改变。
+
+否词记录在本机留存，可导出事件、命中企业及逐词统计CSV。导出文件校验成功后才清理对应记录，失败或并发新增记录保留。清洗结果、执行历史及任务不会被导出清理。
+
+改进新清洗加密文件首次匹配时的内容核验，按授权读取的历史明文证据处理同内容表示差异。旧扫描记录请重新扫描；真实内容变化、读取失败和根目录替换继续拦截。企业透明加密仍依赖有效授权，完整现场验收尚未完成。
+
+[下载0.7.5正式安装包与更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.5)
+
 ## 0.7.4 客服认证失败恢复与数据处理
 
 修复 CSMS 返回 HTTP 401 后，旧任务更新 Token 仍不能重新执行的问题。升级并保存当天有效的 CSMS Token 后，在执行进度打开原任务，点击「重新执行」。身份、日期窗口、计划版本和文件校验通过后，从客服回传继续客户导入和启动，保留原百应任务 ID 与失败历史。升级不会自动重发或启动任务；超出原执行日期或窗口的任务仍按提示处理。
@@ -73,14 +85,14 @@
 
 更新不会自动补传历史遗漏任务，仍需预览确认同步。遇到排期漏传，优先在排期第①步导出存档JSON供负责人核对；常规诊断包不含排期明细。0.6.5 当时尚未提供 Excel 式表头筛选及总览仪表盘。
 
-当前正式版本：**0.7.4**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
+当前正式版本：**0.7.5**。本仓库提供Windows安装包、程序更新资产与员工指南，源码在私有仓库维护。
 
-- [下载0.7.4](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.4)
+- [下载0.7.5](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.5)
 - [员工操作指南](USER_GUIDE.md)
 - [百应Token获取与管理员操作](CREDENTIAL_SYNC.md)
-- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.4/CHANGELOG.md)
-- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.4/MIGRATION.md)
-- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.4/KNOWN-LIMITATIONS.md)
+- [完整更新说明](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.5/CHANGELOG.md)
+- [升级与迁移](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.5/MIGRATION.md)
+- [已知限制](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.5/KNOWN-LIMITATIONS.md)
 
 ## 0.6.4
 
