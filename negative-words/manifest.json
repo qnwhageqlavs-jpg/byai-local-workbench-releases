@@ -4,10 +4,10 @@
     {
       "id": "builtin-basic",
       "name": "基础版",
-      "version": "20261214.1",
-      "url": "https://raw.githubusercontent.com/qnwhageqlavs-jpg/byai-local-workbench-releases/main/negative-words/basic-20261214.1.json",
-      "sha256": "b1c0712d909d155408f0caf289ae6d430bd1903a22cef76c446f1aa5e95d409f",
-      "size_bytes": 17237
+      "version": "20261217.1",
+      "url": "https://raw.githubusercontent.com/qnwhageqlavs-jpg/byai-local-workbench-releases/main/negative-words/basic-20261217.1.json",
+      "sha256": "664e3805f880ddceb9e86955ead6ff34d57fad4034b0efbcc5bf4bbf4498e646",
+      "size_bytes": 15137
     }
   ]
 }
