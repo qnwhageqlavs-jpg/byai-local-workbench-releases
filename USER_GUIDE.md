@@ -1,5 +1,21 @@
 # 百应本地任务工作台员工操作手册
 
+## 0.8.0 任务监控
+
+在「执行工作台 → 执行进度 → 任务监控」查看当天本机任务。切换到「全部任务」可查看其他任务，非本机任务只读。可按创建日期、任务名称、编号、话术或状态筛选，支持排序，选择要显示的指标并拖动调整列顺序。
+
+**启动与暂停**　核对任务名称和运行状态，选中一条或多条可操作任务，点击启动或暂停并确认。启动可能立即发起外呼。若操作结果尚未确认，请先刷新核对，避免重复提交。
+
+**永久终止**　仅支持逐条操作，需两次确认。终止后无法恢复，需要稍后继续的任务请选择暂停。
+
+监控正常情况下每 5 秒刷新，离开页面或最小化窗口时暂停刷新，返回后重新获取状态。暂停刷新不影响百应端正在运行的任务。
+
+客户接通率以总客户数扣除被拦截客户后的数量为分母。「本机记录时间」是本机记录任务的时间，百应接口未提供精确的远端创建时刻。
+
+同一工作台的百应业务接口共用每秒 50 次滚动上限，重试也计入。监控轮询最多每秒 15 次、并发 6 个请求。多台电脑独立计数，共用账号时仍可能遇到平台限流。
+
+[下载 0.8.0 安装包](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.8.0/BYAIWorkbench-0.8.0-Setup.exe) · [更新说明与校验文件](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.8.0)
+
 ## 0.7.9 清洗结果直读
 
 [下载安装包](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/download/v0.7.9/BYAIWorkbench-0.7.9-Setup.exe) · [更新说明与校验文件](https://github.com/qnwhageqlavs-jpg/byai-local-workbench-releases/releases/tag/v0.7.9)
